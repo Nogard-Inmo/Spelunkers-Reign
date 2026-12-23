@@ -747,8 +747,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
   maxHealth: 4
   currentHealth: 0
-  enemySR: {fileID: 0}
-  enemyFlashTime: 0
   healthbarBar: {fileID: 1954343144}
   canRegen: 1
 --- !u!114 &152333782
@@ -883,7 +881,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!195 &158130188
 NavMeshAgent:
   m_ObjectHideFlags: 0
@@ -1095,8 +1093,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Health
   maxHealth: 70
   currentHealth: 0
-  enemySR: {fileID: 0}
-  enemyFlashTime: 0.3
 --- !u!1 &174642197
 GameObject:
   m_ObjectHideFlags: 0
@@ -2113,7 +2109,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &286640917
 Transform:
   m_ObjectHideFlags: 0
@@ -4208,7 +4204,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!212 &804228204
 SpriteRenderer:
   serializedVersion: 2
@@ -5102,7 +5098,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!212 &1180359099
 SpriteRenderer:
   serializedVersion: 2
@@ -5285,8 +5281,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Health
   maxHealth: 50
   currentHealth: 0
-  enemySR: {fileID: 0}
-  enemyFlashTime: 0.3
 --- !u!114 &1180359107
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6924,8 +6918,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
   maxHealth: 100
   currentHealth: 0
-  enemySR: {fileID: 0}
-  enemyFlashTime: 0
   healthbarBar: {fileID: 1954343144}
   canRegen: 1
 --- !u!114 &1626856908
@@ -7500,7 +7492,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1831156371
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7608,7 +7600,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1847968915
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8357,8 +8349,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BoxDrop
   maxHealth: 1
   currentHealth: 0
-  enemySR: {fileID: 0}
-  enemyFlashTime: 0
   drops:
   - {fileID: 1045547328285367341, guid: 1c00f1611d7924a4a9d0c23976d7fdc6, type: 3}
   - {fileID: 1045547328285367341, guid: 9c44742aee32d9346a5036af6b824399, type: 3}

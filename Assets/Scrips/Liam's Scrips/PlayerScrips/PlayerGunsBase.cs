@@ -124,13 +124,6 @@ public class PlayerGunsBase : MonoBehaviour
         print(shootLine.collider.name);
         Instantiate(bulletPrefab, firePoint.position, firePoint.rotation);
 
-        currentAmmo--;
-        if (currentAmmo <= 0)
-        {
-            hasAmmo = false;
-            StartCoroutine(Reload());
-        }
-
         print("shooting:" + shootLine.collider.name);
         if (shootLine.collider != null)
         {
@@ -146,6 +139,13 @@ public class PlayerGunsBase : MonoBehaviour
 
                 }
             }
+        }
+
+        currentAmmo--;
+        if (currentAmmo <= 0)
+        {
+            hasAmmo = false;
+            StartCoroutine(Reload());
         }
     }
     IEnumerator Reload()
